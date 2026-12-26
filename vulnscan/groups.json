@@ -1,0 +1,14 @@
+[
+  {
+    "id": "privacy-retention",
+    "title": "Reduce sensitive data exposure and retention",
+    "requires": ["privacy", "retention"],
+    "fix": "Remove sensitive data from public content, rotate exposed credentials, and enforce a documented retention period."
+  },
+  {
+    "id": "logging-review",
+    "title": "Close logging and review gaps",
+    "requires": ["logging", "review"],
+    "fix": "Assign an owner to review the affected controls and record security events with appropriate access and retention."
+  }
+]
